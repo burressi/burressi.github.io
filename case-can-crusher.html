@@ -3,27 +3,27 @@
 PROGRAMMER: Ian Burress
 PURPOSE: Case study - CAN CRUSHER
 DATE CREATED: 11/10/2026
-RECENT EDIT: 11/24/2026
+RECENT EDIT: 12/22/2026
 PURPOSE: Engineering Portfolio of Ian Burress
 CONTACT INFO: ian.n.burress@gmail.com
 -->
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8" /><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Case Study: Mechanical Can Crusher | Ian Burress</title>
-  <meta name="description" content="Case study of a hand-cranked, gear-driven slider-crank can crusher designed, analysed and 3D printed for ME 470 at Michigan State University, with an interactive 3D model and live kinematics." />
+  <meta name="description" content="Case study of a hand-cranked, gear-driven slider-crank can crusher designed, analyzed and 3D printed for ME 470 at Michigan State University, with an interactive 3D model and live kinematics." />
   <link rel="icon" type="image/png" href="icons/ClearWLogo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" />
-  <link rel="stylesheet" href="style.css?v=13" />
-  <link rel="stylesheet" href="mechanism.css?v=1" />
+  <link rel="stylesheet" href="style.css?v=15" />
+  <link rel="stylesheet" href="mechanism.css?v=4" />
   <script src="script.js" defer></script>
-  <script src="linkage-explorer.js?v=1" defer></script>
-  <script src="can-crusher-data.js?v=1" defer></script>
+  <script src="linkage-explorer.js?v=2" defer></script>
+  <script src="can-crusher-data.js?v=4" defer></script>
   <script src="models/can-crusher-parts.js?v=1" defer></script>
-  <script src="can-crusher-3d.js?v=1" defer></script>
+  <script src="can-crusher-3d.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -47,7 +47,10 @@ CONTACT INFO: ian.n.burress@gmail.com
         <h1>Mechanical Can Crusher</h1>
         <p>A hand-cranked, gear-driven slider-crank that turns two turns of a handle into a 3.6&nbsp;in crushing stroke. Our five-person team chose the mechanism, sized it with a spreadsheet kinematics model, and 3D printed every structural part.</p>
       </header>
-      <figure class="case-cover"><img src="pictures/can-crusher-render.jpg" alt="3D model of the can crusher: a handle and gear pair drive a crank, connecting rod and ram that flattens a can in a printed channel" /></figure>
+      <figure class="case-cover mx-cover-pair">
+        <img src="pictures/CanCrusher2.png" width="621" height="309" alt="CAD assembly of the can crusher in Siemens NX: handle, gear pair, crank supports, crank, connecting rod, ram and housing on a base plate, with bevel gears and a side rod on the far side" />
+        <img src="pictures/CanCrusher3.png" width="716" height="509" alt="The printed can crusher prototype bolted to the aluminum test fixture: white nylon gears, black crank and connecting rod, orange ram in a green housing" />
+      </figure>
       <div class="case-layout">
         <aside class="case-facts" aria-label="Project facts">
           <dl>
@@ -74,9 +77,9 @@ CONTACT INFO: ian.n.burress@gmail.com
             <h2>My Role</h2>
             <ul>
               <li>One of five engineers in ME 470 Group 2, sharing concept selection, linkage analysis, CAD and the build.</li>
+              <li>Owned the hand calculations for the gearing: sizing the gear stage so a comfortable handle force delivers the force needed to crush a can. Teammates led the CAD model and the assembly.</li>
               <li>Carried our Project A lessons into the crusher: we added an offset to the slider line and compared a four-bar linkage before committing.</li>
             </ul>
-            <p class="todo-note"><strong>To fill in:</strong> Name the parts of the crusher you owned, for example the kinematic analysis, the gear check, a specific printed part, or the assembly.</p>
           </section>
 
           <section>
@@ -101,15 +104,16 @@ CONTACT INFO: ian.n.burress@gmail.com
               <li><strong>Longer crank and rod.</strong> A 1.75&nbsp;in crank and 5.25&nbsp;in rod give a 3.57&nbsp;in stroke, which takes a full can and still stops the ram 0.67&nbsp;in short of the end wall.</li>
               <li><strong>A 1&nbsp;in offset.</strong> Our Project A report recommended adding an offset. With the ram&rsquo;s line 1&nbsp;in below the crank axis, the outward stroke takes 188&deg; of crank rotation and the return takes 172&deg;. Turned in the direction shown in the model, the crushing stroke is the slower, higher-force one.</li>
               <li><strong>A 2:1 gear stage.</strong> A 1.2&nbsp;in pinion on the handle drives a 2.4&nbsp;in gear on the crank, which doubles the torque reaching the crank.</li>
+              <li><strong>A side rod that notches the can.</strong> On the far side, a 1:1 bevel gear pair on the end of the crankshaft turns a threaded rod that notches a dent in the side of the can. A thin can loaded on its ends fails by buckling, and a dent gives the buckle a place to start, so the can gives way at a lower force than an undamaged one.</li>
               <li><strong>Parts designed for printing and assembly.</strong> The crankshaft prints in two halves so the closed end of the connecting rod can slide onto the pin. Split pillow blocks with screw-down caps hold the crank. An opening in the chamber floor lets each flattened can drop out on its own.</li>
             </ul>
           </section>
 
           <section aria-labelledby="explore-crusher">
             <h2 id="explore-crusher">Explore the Crusher</h2>
-            <p>This is our CAD, built from the team&rsquo;s STL files. Press play to run a full cycle: a can drops in, the ram flattens it, and on the return stroke the flattened can falls out through the floor. Drag the crank-angle slider to stop anywhere in the cycle, and pick a part to see what it does.</p>
+            <p>This is our CAD assembly, built from the team&rsquo;s STL files. The bought parts that have no STL file (the gears, the bevel gears, side rod and notching tip, the bolts and the base plate) are added from the CAD assembly and the prototype photo. Press play to run a full cycle: a can drops in, the side rod notches a dent in it, the ram flattens it, and on the return stroke the flattened can falls out through the floor. <strong>Notch window</strong> looks through the far wall at the dent. Drag the crank-angle slider to stop anywhere in the cycle, and pick a part to see what it does.</p>
             <div id="crusher-explorer">
-              <noscript><p>The interactive model needs JavaScript. The crusher&rsquo;s parts are the handle and grip, a 2:1 gear pair, the gear support, a two-piece crankshaft, two split crank supports, the connecting rod, the crusher ram, the housing and a mounting board.</p></noscript>
+              <noscript><p>The interactive model needs JavaScript. The crusher&rsquo;s parts are the handle and grip, a 2:1 gear pair, the gear support, a two-piece crankshaft, two split crank supports, a bevel gear pair and a side rod on the far side that notches the can, the connecting rod, the crusher ram, the housing, and a base plate with bolts.</p></noscript>
             </div>
           </section>
 
@@ -137,7 +141,7 @@ CONTACT INFO: ian.n.burress@gmail.com
               <div><strong>0.67 in</strong><span>final gap to the end wall</span></div>
             </div>
             <p>The final design packs 10 printed part designs (12 prints) onto one base, driven by a 3.75&nbsp;in handle. It needs about 28&nbsp;lbf at the handle in the worst case to push 112&nbsp;lbf at the ram, before friction.</p>
-            <p class="todo-note"><strong>To fill in:</strong> Add how the physical prototype performed, for example whether it crushed cans on demo day, how many handle turns it took, and any part that cracked or needed a reprint.</p>
+            <!-- TO FILL IN (hidden): Add how the physical prototype performed, for example whether it crushed cans on demo day, how many handle turns it took, and any part that cracked or needed a reprint. -->
           </section>
 
           <section>
@@ -151,11 +155,10 @@ CONTACT INFO: ian.n.burress@gmail.com
 
           <section>
             <h2>Gallery</h2>
-            <div class="case-gallery">
-              <figure><img src="pictures/CanCrusher2.png" alt="Mechanical can crusher prototype, view 2" loading="lazy" /><figcaption>Can crusher prototype</figcaption></figure>
-              <figure><img src="pictures/CanCrusher1.png" alt="Mechanical can crusher prototype, view 1" loading="lazy" /><figcaption>Can crusher prototype</figcaption></figure>
-              <figure><img src="pictures/CanCrusher3.png" alt="Mechanical can crusher prototype, view 3" loading="lazy" /><figcaption>Can crusher prototype</figcaption></figure>
-              <figure><img src="pictures/can-crusher-chamber.jpg" alt="3D model looking into the crushing chamber with a flattened can against the end wall" loading="lazy" /><figcaption>3D model: the can at full stroke</figcaption></figure>
+            <div class="case-gallery is-contain">
+              <figure><img src="pictures/CanCrusher2.png" alt="CAD assembly of the can crusher in Siemens NX" loading="lazy" /><figcaption>CAD assembly (Siemens NX)</figcaption></figure>
+              <figure><img src="pictures/CanCrusher1.png" alt="Exploded assembly drawing of the can crusher with numbered parts" loading="lazy" /><figcaption>Exploded assembly drawing</figcaption></figure>
+              <figure><img src="pictures/CanCrusher3.png" alt="The printed can crusher prototype bolted to the aluminum test fixture" loading="lazy" /><figcaption>Printed prototype on the test fixture</figcaption></figure>
             </div>
           </section>
 
@@ -175,9 +178,10 @@ CONTACT INFO: ian.n.burress@gmail.com
         <a href="https://www.linkedin.com/in/ian-burress22/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://github.com/burressi" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="mailto:ian.n.burress@gmail.com">ian.n.burress@gmail.com</a>
-        <a href="Burress%20Resume.pdf">R&eacute;sum&eacute; (PDF)</a>
+        <a href="Burress%20Resume.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute; (PDF)</a>
       </p>
     </div>
   </footer>
 </body>
 </html>
+
