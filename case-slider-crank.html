@@ -3,25 +3,24 @@
 PROGRAMMER: Ian Burress
 PURPOSE: Case study - SLIDER CRANK
 DATE CREATED: 11/10/2026
-RECENT EDIT: 11/24/2026
-PURPOSE: Engineering Portfolio of Ian Burress
+RECENT EDIT: 12/22/2026
 CONTACT INFO: ian.n.burress@gmail.com
 -->
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8" /><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Case Study: Slider Crank Paperweight | Ian Burress</title>
-  <meta name="description" content="Case study of a 3D-printed slider-crank desk paperweight designed and analysed for ME 470 at Michigan State University, with a live, interactive kinematics model." />
+  <meta name="description" content="Case study of a 3D-printed slider-crank desk paperweight designed and analyzed for ME 470 at Michigan State University, with live, interactive kinematics." />
   <link rel="icon" type="image/png" href="icons/ClearWLogo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap" />
-  <link rel="stylesheet" href="style.css?v=13" />
-  <link rel="stylesheet" href="mechanism.css?v=1" />
+  <link rel="stylesheet" href="style.css?v=15" />
+  <link rel="stylesheet" href="mechanism.css?v=4" />
   <script src="script.js" defer></script>
-  <script src="slider-crank-data.js?v=1" defer></script>
-  <script src="linkage-explorer.js?v=1" defer></script>
+  <script src="slider-crank-data.js?v=4" defer></script>
+  <script src="linkage-explorer.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -74,7 +73,7 @@ CONTACT INFO: ian.n.burress@gmail.com
               <li>One of five engineers in ME 470 Group 2, sharing concept generation, linkage analysis, CAD and the build.</li>
               <li>Co-authored the Project A report, including the lessons we carried into the can crusher.</li>
             </ul>
-            <p class="todo-note"><strong>To fill in:</strong> Name the parts you owned, for example the kinematic analysis, a specific printed part, or the assembly and threading fix.</p>
+            <!-- TO FILL IN (hidden): Name the parts you owned, for example the kinematic analysis, a specific printed part, or the assembly and threading fix. -->
           </section>
 
           <section>
@@ -102,7 +101,7 @@ CONTACT INFO: ian.n.burress@gmail.com
 
           <section aria-labelledby="explore-slider">
             <h2 id="explore-slider">Explore the Mechanism</h2>
-            <p>This is our Project A spreadsheet model running live. It uses the link lengths from Figure 1 and the 3.5&nbsp;in handle. Press play, drag the orange crank pin, or click and drag across any chart. <strong>Jump to 100&deg;</strong> sets the angle from the worked example in our report.</p>
+            <p>This is our Project A spreadsheet model running live. It uses the link lengths from Figure 1 and the 3.5&nbsp;in handle we built. Press play to turn the crank, drag the orange crank pin or the crank-angle slider to stop anywhere in the turn, or click and drag across any chart. <strong>Jump to 100&deg;</strong> sets the angle from the worked example in our report.</p>
             <div id="slider-explorer" data-linkage="SLIDER_CRANK">
               <noscript><p>The live model needs JavaScript. At a crank angle of 100&deg;, the slider is at d = 2.78 in, the rod angle is 165.7&deg;, the transmission angle is 75.7&deg; and the slider moves at about 3.5 in/s toward the crank.</p></noscript>
             </div>
@@ -117,7 +116,7 @@ CONTACT INFO: ian.n.burress@gmail.com
               <div><strong>4.5 : 1</strong><span>minimum mechanical advantage</span></div>
               <div><strong>1</strong><span>degree of freedom</span></div>
             </div>
-            <p>On paper, the linkage met its goals: a full-rotation crank with a transmission angle far above the 40&deg; guideline. The miss was the upside-down requirement. Nothing locked the piston into its support, so the paperweight couldn&rsquo;t run upside down. Our fix was a revised piston support that encloses the slider.</p>
+            <p>On paper, the linkage met its goals: a full-rotation crank with a transmission angle far above the 40&deg; guideline. The miss was the upside-down requirement. Nothing locked the piston into its support, so the paperweight couldn&rsquo;t run upside down. Our fix was a revised piston support that encloses the slider, shown below beside the CAD assembly.</p>
             <div class="mx-pair">
               <figure class="mx-figure">
                 <img src="pictures/slider-crank-assembly.png" alt="CAD assembly of the slider crank: colored printed parts on a grey baseplate with metal fasteners" loading="lazy" />
@@ -166,7 +165,7 @@ CONTACT INFO: ian.n.burress@gmail.com
         <a href="https://www.linkedin.com/in/ian-burress22/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://github.com/burressi" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="mailto:ian.n.burress@gmail.com">ian.n.burress@gmail.com</a>
-        <a href="Burress%20Resume.pdf">R&eacute;sum&eacute; (PDF)</a>
+        <a href="Burress%20Resume.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute; (PDF)</a>
       </p>
     </div>
   </footer>
